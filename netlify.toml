@@ -1,0 +1,4 @@
+# Netlify publikuje gotową stronę z folderu "strona".
+# Po zmianie notatek uruchom lokalnie: python strona/build.py, a potem wyślij zmiany na GitHub.
+[build]
+  publish = "strona"
